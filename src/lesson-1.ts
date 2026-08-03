@@ -1,11 +1,41 @@
-console.log('Hello World');
+// console.log('Hello World');
 let age: number = 20;
 
-console.log(age);
+// console.log(age);
 
 
-enum Test {Test01 = 2, Test02, Test03};
+const enum Test {Test01 = 2, Test02, Test03};
 
 let test: Test = Test.Test02;
 
-console.log(test);
+// console.log(test);
+
+function calculateTax(income: number, taxYear?:number): number{
+
+    let x = 10;
+    if(income> 10_000)
+        return income * 1.5;
+
+    return income*2;
+
+}
+
+// console.log(calculateTax(11_000));
+
+let objTest: {
+    readonly id: number,
+    name: string,
+    fax?: string, //optional
+    retire: (date: Date)=> void
+} = {
+    id: 1,
+    name: 'Saurabh',
+    retire: (date: Date)=>{
+        return date
+    }
+
+};
+
+
+console.log(objTest);
+console.log(objTest.retire(new Date("2026/02/12")));
