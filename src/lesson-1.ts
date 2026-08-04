@@ -4,7 +4,7 @@ let age: number = 20;
 // console.log(age);
 
 
-const enum Test {Test01 = 2, Test02, Test03};
+const enum Test {Test01 = 2, Test02, Test03}; //pascal case
 
 let test: Test = Test.Test02;
 
@@ -37,5 +37,25 @@ let objTest: {
 };
 
 
-console.log(objTest);
-console.log(objTest.retire(new Date("2026/02/12")));
+// console.log(objTest);
+// console.log(objTest.retire(new Date("2026/02/12")));
+
+// using type alias
+
+type GenericObj = {
+    id: number,
+    name: string,
+    taxesApplied?: boolean,
+    func: (petName: string)=> void 
+}
+
+let testObj01: GenericObj={
+    id: 10,
+    name: "Saurabh",
+    taxesApplied: true,
+    func:(petName:string)=>{
+        return petName;
+    }
+}
+
+console.log(testObj01);

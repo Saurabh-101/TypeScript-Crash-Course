@@ -9,7 +9,7 @@ var Test;
     Test[Test["Test02"] = 3] = "Test02";
     Test[Test["Test03"] = 4] = "Test03";
 })(Test || (Test = {}));
-;
+; //pascal case
 let test = Test.Test02;
 // console.log(test);
 function calculateTax(income, taxYear) {
@@ -26,6 +26,12 @@ let objTest = {
         return date;
     }
 };
-console.log(objTest);
-console.log(objTest.retire(new Date("2026/02/12")));
+let testObj01 = {
+    id: 10,
+    name: "Saurabh",
+    func: (petName) => {
+        return petName;
+    }
+};
+console.log(testObj01);
 //# sourceMappingURL=lesson-1.js.map
