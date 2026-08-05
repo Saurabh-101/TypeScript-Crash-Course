@@ -89,3 +89,11 @@ let textBox : UIWidget = {
     drag: () => {},
     resize: () => {}
 }
+
+
+// Literal (exact, specific);
+
+type Metric = 'cm' | 'm' | 'km';
+
+let distUnit : Metric = 'km' //valur other than specified in the Metric type will throw error;
+
