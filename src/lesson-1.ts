@@ -71,6 +71,21 @@ function kgToGrams(weight : number | string) : number{
 
 }
 
-console.log(kgToGrams(2.2));
+// console.log(kgToGrams(2.2));
 
-console.log(kgToGrams("3.2"));
+// console.log(kgToGrams("3.2"));
+
+type Draggable = {
+    drag: () => void
+}
+
+type Resizeable = {
+    resize: () => void
+}
+
+type UIWidget = Draggable & Resizeable; // Intersection type
+
+let textBox : UIWidget = {
+    drag: () => {},
+    resize: () => {}
+}

@@ -41,6 +41,8 @@ function kgToGrams(weight) {
     }
     return parseFloat(weight) * 1000;
 }
-console.log(kgToGrams(2.2));
-console.log(kgToGrams("3.2"));
+let textBox = {
+    drag: () => { },
+    resize: () => { }
+};
 //# sourceMappingURL=lesson-1.js.map
