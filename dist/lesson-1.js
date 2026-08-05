@@ -29,9 +29,18 @@ let objTest = {
 let testObj01 = {
     id: 10,
     name: "Saurabh",
+    taxesApplied: true,
     func: (petName) => {
         return petName;
     }
 };
-console.log(testObj01);
+// console.log(testObj01);
+function kgToGrams(weight) {
+    if (typeof weight === 'number') {
+        return weight * 1000;
+    }
+    return parseFloat(weight) * 1000;
+}
+console.log(kgToGrams(2.2));
+console.log(kgToGrams("3.2"));
 //# sourceMappingURL=lesson-1.js.map
