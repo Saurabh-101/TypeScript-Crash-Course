@@ -97,3 +97,13 @@ type Metric = 'cm' | 'm' | 'km';
 
 let distUnit : Metric = 'km' //valur other than specified in the Metric type will throw error;
 
+function printText(text : string | null){
+
+    if(text)
+        console.log(text);
+    else
+        console.log('Hello World!!');
+
+}
+
+printText(null);

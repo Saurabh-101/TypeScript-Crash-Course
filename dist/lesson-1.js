@@ -45,4 +45,12 @@ let textBox = {
     drag: () => { },
     resize: () => { }
 };
+let distUnit = 'km'; //valur other than specified in the Metric type will throw error;
+function printText(text) {
+    if (text)
+        console.log(text);
+    else
+        console.log('Hello World!!');
+}
+printText(null);
 //# sourceMappingURL=lesson-1.js.map
