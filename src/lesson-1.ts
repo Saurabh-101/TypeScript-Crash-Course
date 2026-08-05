@@ -106,4 +106,22 @@ function printText(text : string | null){
 
 }
 
-printText(null);
+// printText(null);
+
+type Employee = {
+    date_of_birth: Date
+}
+
+function getEmp(id:number) : Employee | null | undefined {
+
+    return id===0 ? null : {date_of_birth: new Date()};
+
+}
+
+let emp = getEmp(1);
+
+// if(emp !== null && emp !== undefined)
+//     console.log(emp.date_of_birth);
+
+console.log(emp?.date_of_birth?.getFullYear()); //Optional Chaining
+

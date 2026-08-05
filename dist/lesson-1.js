@@ -52,5 +52,11 @@ function printText(text) {
     else
         console.log('Hello World!!');
 }
-printText(null);
+function getEmp(id) {
+    return id === 0 ? null : { date_of_birth: new Date() };
+}
+let emp = getEmp(1);
+// if(emp !== null && emp !== undefined)
+//     console.log(emp.date_of_birth);
+console.log(emp?.date_of_birth?.getFullYear()); //Optional Chaining
 //# sourceMappingURL=lesson-1.js.map
